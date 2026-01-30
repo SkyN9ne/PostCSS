@@ -96,7 +96,7 @@
     "check-dts": "^0.7.2",
     "clean-publish": "^4.3.0",
     "concat-with-sourcemaps": "^1.1.0",
-    "eslint": "^8.57.0",
+    "eslint": "^9.26.0",
     "nanodelay": "^1.0.8",
     "nanospy": "^1.0.0",
     "postcss-parser-tests": "^8.8.0",
